@@ -3,8 +3,8 @@ After you have followed https://github.com/single-cell-data/SOMA/wiki/Release-pr
 * Make a PR like https://github.com/TileDB-Inc/somacore-feedstock/pull/20
   * Update the version
   * To get the SHA256:
-    * Do not go to the release you just tagged like https://github.com/single-cell-data/SOMA/releases/tag/python-v1.0.21 an find the "Source code" (`.tar.gz`) link and copy the link address -- that's the right thing to do for https://github.com/TileDB-Inc/tiledbsoma-feedstock but not for https://github.com/TileDB-Inc/somacore-feedstock
-    * Do go to https://pypi.org/project/somacore/1.0.21/#files (replace 21 with your n) and find "Source distribution" and "view hashes" and copy the SHA256
+    * Do NOT go to the release you just tagged like https://github.com/single-cell-data/SOMA/releases/tag/python-v1.0.21 an find the "Source code" (`.tar.gz`) link and copy the link address -- that's the right thing to do for https://github.com/TileDB-Inc/tiledbsoma-feedstock but not for https://github.com/TileDB-Inc/somacore-feedstock
+    * Do go to https://pypi.org/project/somacore/1.0.21/#files (replace 1.0.21 with your version) and find "Source distribution" and "view hashes" and copy the SHA256
     * Put that in the PR as well
 * Submit the PR for review
 * Once it's merged go to https://github.com/TileDB-Inc/somacore-feedstock
