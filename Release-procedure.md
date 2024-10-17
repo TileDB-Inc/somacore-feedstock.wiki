@@ -8,7 +8,7 @@ After you have followed https://github.com/single-cell-data/SOMA/wiki/Release-pr
     * Put that in the PR as well
 * Submit the PR for review
 * Once it's merged go to https://github.com/TileDB-Inc/somacore-feedstock
-* Click the yellow dot at Commits
+* Click the yellow dot at Commits (may be a green checkmark if you come back to it later)
   * Like https://github.com/TileDB-Inc/somacore-feedstock/runs/nnnnnnnnn
   * Wait for https://anaconda.org/tiledb/somacore/files
   * Wait another half hour or so for this to "propagate to Anaoconda CDN" before putting up a PR on the TileDB-SOMA repo's feedstock repo https://github.com/TileDB-Inc/tiledbsoma-feedstock
